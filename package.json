@@ -1,0 +1,37 @@
+{
+  "name": "schedule-c-receipt-check",
+  "version": "1.0.0",
+  "description": "Zero-dependency offline CLI to audit freelance and sole-proprietor IRS Schedule C receipt registers and receipt folders with exact integer-cent math, 50% meals half-up rounding, duplicate detection, CPA-safe filename generation, and CSV formula-injection checks.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "schedule-c",
+    "tax-receipts",
+    "freelance-taxes",
+    "sole-proprietor",
+    "bookkeeping",
+    "accounting",
+    "expense-audit",
+    "csv-injection",
+    "offline-cli",
+    "zero-dependency"
+  ],
+  "bin": {
+    "schedule-c-receipt-check": "./bin/schedule-c-receipt-check.mjs"
+  },
+  "exports": {
+    ".": "./src/audit.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "demo": "node bin/schedule-c-receipt-check.mjs --demo"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CHInatsuShita/schedule-c-receipt-check.git"
+  },
+  "homepage": "https://receiptvault-3io.pages.dev"
+}
